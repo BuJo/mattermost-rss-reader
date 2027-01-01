@@ -1,6 +1,6 @@
 module github.com/BuJo/mattermost-rss-reader
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/coreos/go-systemd/v22 v22.5.0
@@ -27,6 +27,6 @@ require (
 	github.com/prometheus/procfs v0.16.0 // indirect
 	golang.org/x/net v0.38.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.36.6 // indirect
 )
